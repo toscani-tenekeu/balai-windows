@@ -71,4 +71,4 @@ Pushing a tag such as `v0.1.0` builds, tests and publishes a release.
 
 ## License
 
-MIT
+Balai for Windows is free software under the [MIT License](LICENSE).
